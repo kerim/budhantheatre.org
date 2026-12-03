@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Budhan Theatre</title>
+<script>
+  // Like the old Wix site: an address with a slash at the end ("/history/")
+  // goes to the page without it ("/history").
+  (function () {
+    var p = location.pathname;
+    if (p.length > 1 && /\/$/.test(p)) {
+      location.replace(p.replace(/\/+$/, '') + location.search + location.hash);
+    }
+  })();
+</script>
+<style>
+  body { margin: 0; background: #fff; color: #333; font: 16px/1.6 verdana, geneva, sans-serif; }
+  header { background: rgb(12, 129, 17); color: #fff; padding: 24px 16px; }
+  header a { color: #fff; text-decoration: none; font: bold 32px/1.1 "Arial Narrow", Arial, sans-serif; }
+  header p { margin: 6px 0 0; font-weight: bold; }
+  main { max-width: 640px; margin: 40px auto; padding: 0 16px; }
+  h1 { color: rgb(12, 129, 17); font-size: 26px; }
+  main a { color: rgb(12, 129, 17); font-weight: bold; }
+</style>
+</head>
+<body>
+<header>
+  <a href="/">Budhan Theatre</a>
+  <p>Theatre for Community Development</p>
+</header>
+<main>
+  <h1>Page not found</h1>
+  <p>Sorry, there is no page at this address.</p>
+  <p><a href="/">Go to the Budhan Theatre home page</a></p>
+</main>
+</body>
+</html>
