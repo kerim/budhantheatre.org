@@ -10,7 +10,10 @@
   (function () {
     var p = location.pathname;
     if (p.length > 1 && /\/$/.test(p)) {
-      location.replace(p.replace(/\/+$/, '') + location.search + location.hash);
+      // Collapse leading slashes so "//other-site.com/" can't send people elsewhere.
+      var t = '/' + p.replace(/\/+$/, '').replace(/^[\/\\]+/, '');
+      var u = new URL(t + location.search + location.hash, location.origin);
+      if (u.origin === location.origin) location.replace(u.href);
     }
   })();
 </script>
